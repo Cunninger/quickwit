@@ -8551,7 +8551,7 @@ dependencies = [
  "time",
  "tokio",
  "tracing",
- "ulid",
+ "ulid 3.0.0",
 ]
 
 [[package]]
@@ -8615,7 +8615,7 @@ dependencies = [
  "smallvec",
  "tokio",
  "tracing",
- "ulid",
+ "ulid 3.0.0",
 ]
 
 [[package]]
@@ -8832,7 +8832,7 @@ dependencies = [
  "time",
  "tokio",
  "tracing",
- "ulid",
+ "ulid 3.0.0",
  "unicode-segmentation",
  "utoipa",
  "vrl",
@@ -8876,7 +8876,7 @@ dependencies = [
  "tower 0.5.3",
  "tracing",
  "tracing-opentelemetry",
- "ulid",
+ "ulid 3.0.0",
  "utoipa",
 ]
 
@@ -9093,7 +9093,7 @@ dependencies = [
  "tower 0.5.3",
  "tracing",
  "tracing-subscriber",
- "ulid",
+ "ulid 3.0.0",
  "utoipa",
  "uuid",
 ]
@@ -9176,7 +9176,7 @@ dependencies = [
  "thrift",
  "tokio",
  "tracing",
- "ulid",
+ "ulid 3.0.0",
 ]
 
 [[package]]
@@ -9212,7 +9212,7 @@ dependencies = [
  "tower 0.5.3",
  "tracing",
  "tracing-opentelemetry",
- "ulid",
+ "ulid 3.0.0",
  "utoipa",
  "zstd",
 ]
@@ -9310,7 +9310,7 @@ dependencies = [
  "tracing",
  "tracing-opentelemetry",
  "ttl_cache",
- "ulid",
+ "ulid 3.0.0",
  "utoipa",
 ]
 
@@ -9448,7 +9448,7 @@ dependencies = [
  "tokio-util",
  "tracing",
  "tracing-subscriber",
- "ulid",
+ "ulid 3.0.0",
 ]
 
 [[package]]
@@ -12748,7 +12748,16 @@ version = "1.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "470dbf6591da1b39d43c14523b2b469c86879a53e8b758c8e090a470fe7b1fbe"
 dependencies = [
- "rand 0.9.4",
+ "web-time",
+]
+
+[[package]]
+name = "ulid"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "947dde63b6d514cc5e044edad4e0ca7261afd1099d16c83d942cb2b2f348689c"
+dependencies = [
+ "rand 0.10.2",
  "serde",
  "web-time",
 ]
@@ -12956,7 +12965,7 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.118",
- "ulid",
+ "ulid 1.2.1",
 ]
 
 [[package]]
